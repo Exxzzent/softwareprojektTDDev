@@ -1,0 +1,3 @@
+branch: run/t2-gpt6.1terra-incremental-r1
+commit: 186ead98ee0145237c2a3aa16d47ac0252f5edf3
+repo: https://github.com/Exxzzent/softwareprojekt.git

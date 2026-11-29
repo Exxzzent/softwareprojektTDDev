@@ -1,0 +1,27 @@
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-01", "test_id": "TC-01", "verdict": "pass", "report": ""}
+{"event": "feature_admitted", "approach": "incremental", "test_id": "TC-01", "level": "pass", "round": 1}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-02", "test_id": "TC-01", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-02", "test_id": "TC-02", "verdict": "partial", "report": "Feature: Page structure follows the UI specification\nExpected: The specified page structure including a status badge.\nObserved failure: Gestoppt appears as plain text rather than a visual badge.\nSteps completed before failure: 2"}
+{"event": "feature_admitted", "approach": "incremental", "test_id": "TC-02", "level": "partial", "round": 1}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-03", "test_id": "TC-01", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-03", "test_id": "TC-02", "verdict": "partial", "report": "Feature: Page structure follows the UI specification\nExpected: The specified page structure including a status badge.\nObserved failure: Gestoppt appears as plain text rather than a visual badge.\nSteps completed before failure: 2"}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-03", "test_id": "TC-03", "verdict": "pass", "report": ""}
+{"event": "feature_admitted", "approach": "incremental", "test_id": "TC-03", "level": "pass", "round": 1}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-04", "test_id": "TC-01", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-04", "test_id": "TC-02", "verdict": "partial", "report": "Feature: Page structure follows the UI specification\nExpected: The specified page structure including a status badge.\nObserved failure: Gestoppt appears as plain text rather than a visual badge.\nSteps completed before failure: 2"}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-04", "test_id": "TC-03", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-04", "test_id": "TC-04", "verdict": "pass", "report": ""}
+{"event": "feature_admitted", "approach": "incremental", "test_id": "TC-04", "level": "pass", "round": 1}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-05", "test_id": "TC-01", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-05", "test_id": "TC-02", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-05", "test_id": "TC-03", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-05", "test_id": "TC-04", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-05", "test_id": "TC-05", "verdict": "pass", "report": ""}
+{"event": "feature_admitted", "approach": "incremental", "test_id": "TC-05", "level": "pass", "round": 1}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-06", "test_id": "TC-01", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-06", "test_id": "TC-02", "verdict": "partial", "report": "Feature: Page structure follows the UI specification\nExpected: The specified page structure including a status badge.\nObserved failure: Gestoppt appears as plain text rather than a visual badge.\nSteps completed before failure: 2"}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-06", "test_id": "TC-03", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-06", "test_id": "TC-04", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-06", "test_id": "TC-05", "verdict": "pass", "report": ""}
+{"event": "test_eval", "approach": "incremental", "round": 1, "phase": "incr:TC-06", "test_id": "TC-06", "verdict": "pass", "report": ""}
+{"event": "feature_admitted", "approach": "incremental", "test_id": "TC-06", "level": "pass", "round": 1}
